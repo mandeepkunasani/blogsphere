@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/.env
+server/uploads
+server/src/generated
+client/test-results
+client/playwright-report
+.git

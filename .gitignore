@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+server/uploads
+server/src/generated
+client/test-results
+client/playwright-report
+coverage
+.DS_Store
